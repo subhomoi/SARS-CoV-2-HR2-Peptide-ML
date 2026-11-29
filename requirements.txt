@@ -1,0 +1,23 @@
+Core dependencies:
+
+numpy==1.24.2
+
+pandas==2.0.0
+
+scipy>=1.10.0
+
+scikit-learn==1.3.0
+
+xgboost==2.0.0
+
+torch==2.0.1
+
+transformers>=4.30.0
+
+biopython==1.81
+
+matplotlib==3.7.1
+
+seaborn==0.12.2
+
+openpyxl>=3.1.0
