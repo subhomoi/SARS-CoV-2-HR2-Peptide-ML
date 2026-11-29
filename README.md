@@ -13,6 +13,3 @@ This repository implements a structure-guided machine learning pipeline for opti
 1. **Data curation and structure-aware augmentation** (`step1_generate_embeddings.py`) — Curates 62 unique coronavirus fusion inhibitor peptides and generates 84 conservative single-point mutants in the `< 50 nM` regime (146 training samples total).
 2. **Feature engineering and ensemble regression** (`step2_train_predictor.py`) — Integrates 50 PCA-reduced ESM-2 (`facebook/esm2_t33_650M_UR50D`) embeddings, 11 physicochemical descriptors, and 6 structure-informed features (67 features total) to train an 8-model regression ensemble with leakage-free 5-fold cross-validation.
 3. **Constrained mutational scanning and diversity selection** (`step3_enhanced_generation.py`) — Performs structure-guided single- and double-mutant generation on 8 experimentally validated parent scaffolds (`IC50`: 10–100 nM), applies physicochemical and prediction-uncertainty (`SD ≤ 10.0 nM`) filters, and prioritizes diverse lead candidates (`V01`–`V06`) via ESM-2 cosine similarity (`< 0.92`).
-4. **Consensus structural validation summary** (`plot_abcfold_combined_si.py`) — Parses AlphaFold 3 and Chai-1 outputs from ABCFold (`index.html` and `*_confidences.json`) to generate `ABCFold_metrics_summary.csv` and Supplementary Figure S1.
-
-
