@@ -1,0 +1,8 @@
+# Step 1: Curate dataset and generate structure-aware augmented training set
+python step1_generate_embeddings.py
+
+# Step 2: Extract ESM-2 + structural features and train the 8-model ensemble
+python step2_train_predictor.py
+
+# Step 3: Generate, screen, and select diverse lead peptide variants (V01–V06)
+python step3_enhanced_generation.py
